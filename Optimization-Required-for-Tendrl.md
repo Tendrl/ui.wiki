@@ -1,6 +1,6 @@
-* Improve responsiveness on all CRUD views
+* Improve responsiveness on all CRUD views.
 * Create Ceph cluster - 
-  * A new API call should not get fired to get the journal mapping, if the data has not been changed from “Roles” tab to “Journal Configuration” tab.
+  * A new API call should not get fired every time to fetch the journal mapping, if the data has not been changed from “Roles” tab to “Journal Configuration” tab.
   * Reduce response time for Journal configuration API call.
 * Value of Donut charts and Trendline charts should be optimized.
 * Reduce GetNodeList API response time.
