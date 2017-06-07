@@ -4,3 +4,4 @@
   * Reduce response time for Journal configuration API call.
 * Value of Donut charts and Trendline charts should be optimized.
 * Reduce GetNodeList API response time.
+* To use Server Sent Events/Web sockets instead of polling.
