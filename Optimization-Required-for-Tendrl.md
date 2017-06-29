@@ -5,3 +5,4 @@
 * Value of Donut charts and Trendline charts should be optimized.
 * Reduce GetNodeList API response time.
 * To use Server Sent Events/Web sockets instead of polling.
+* Create component for list views
